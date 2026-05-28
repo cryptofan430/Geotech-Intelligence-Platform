@@ -1,0 +1,32 @@
+# Web API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+
+# Database
+sqlalchemy>=2.0.36
+geoalchemy2>=0.15.2
+asyncpg>=0.30.0
+alembic>=1.14.0
+psycopg2-binary>=2.9.10
+
+# PDF & OCR
+pymupdf>=1.24.0
+pdfplumber>=0.11.4
+pytesseract>=0.3.13
+Pillow>=11.0.0
+
+# AI extraction
+openai>=1.55.0
+anthropic>=0.39.0
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+
+# Geo & visualization
+shapely>=2.0.6
+plotly>=5.24.0
+kaleido>=0.2.1
+
+# Utilities
+httpx>=0.28.0
+python-dotenv>=1.0.1
